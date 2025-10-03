@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Rotating Ferris Wheel</title>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: lightblue;
+  }
+
+  .wheel {
+    width: 300px;
+    height: 300px;
+    border: 3px solid black;
+    border-radius: 50%;
+    position: relative;
+    animation: spin 10s linear infinite;
+  }
+
+  .hub {
+    width: 20px;
+    height: 20px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 140px;
+    left: 140px;
+  }
+
+  .cabin {
+    width: 30px;
+    height: 30px;
+    background: red;
+    position: absolute;
+  }
+
+  .cabin1 { top: 0; left: 135px; }
+  .cabin2 { top: 50px; left: 250px; }
+  .cabin3 { top: 200px; left: 250px; }
+  .cabin4 { top: 250px; left: 135px; }
+  .cabin5 { top: 200px; left: 20px; }
+  .cabin6 { top: 50px; left: 20px; }
+
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+</style>
+</head>
+<body>
+
+<div class="wheel">
+  <div class="hub"></div>
+  <div class="cabin cabin1"></div>
+  <div class="cabin cabin2"></div>
+  <div class="cabin cabin3"></div>
+  <div class="cabin cabin4"></div>
+  <div class="cabin cabin5"></div>
+  <div class="cabin cabin6"></div>
+</div>
+
+</body>
+</html>

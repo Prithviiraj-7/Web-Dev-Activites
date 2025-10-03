@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Custom Layout</title>
+<style>
+body {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.container {
+  width: 1200px;
+  height: 1000px;
+  border: 4px solid orange;
+  display: grid;
+  grid-template-rows: 1fr 2fr;
+  gap: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.top {
+  border: 4px solid purple;
+}
+
+.bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.left {
+  border: 4px solid green;
+}
+
+.middle {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 10px;
+  border: 4px solid blue;
+}
+
+.middle div {
+  border: 4px solid blue;
+}
+
+.right {
+  border: 4px solid black;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="top"></div>
+  <div class="bottom">
+    <div class="left"></div>
+    <div class="middle">
+      <div></div>
+      <div></div>
+    </div>
+    <div class="right"></div>
+  </div>
+</div>
+
+</body>
+</html>
